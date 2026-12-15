@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Игра в кальмара — музыка</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #12121c;
+    color: #eee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 16px;
+  }
+  h1 { color: #ff4d6d; text-align: center; margin: 0 0 8px; }
+  .sub { color: #9aa; margin-bottom: 30px; text-align: center; }
+  .btn {
+    display: inline-block;
+    background: #2fbf4f;
+    color: #fff;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 16px 40px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+  }
+  .btn:hover { background: #28a344; }
+  .box {
+    background: #1c1c2a;
+    border: 1px solid #333;
+    border-radius: 12px;
+    max-width: 620px;
+    width: 100%;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+  }
+  h2 { color: #ffd166; font-size: 20px; margin-top: 0; }
+  ol { line-height: 1.7; padding-left: 22px; margin: 0; }
+  code {
+    background: #2a2a3d;
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #7ecbff;
+  }
+</style>
+</head>
+<body>
+  <h1>🎵 Игра в кальмара — музыка</h1>
+  <div class="sub">Скачай пак с музыкой для Minecraft</div>
+  <a class="btn" href="MyMusicPack.zip" download>⬇ Скачать пак</a>
+
+  <div class="box">
+    <h2>Вариант 1 — перетащить папку</h2>
+    <ol>
+      <li>Нажми «⬇ Скачать» — скачается <code>MyMusicPack.zip</code></li>
+      <li>Открой zip — двойной щелчок по нему</li>
+      <li>Нажми <code>Win + R</code>, впиши <code>%appdata%\.minecraft\resourcepacks</code> и нажми Enter</li>
+      <li>Перетащи мышкой папку <code>MyMusicPack</code> из окна zip в открывшуюся папку</li>
+      <li>В игре: Настройки → Наборы ресурсов → активируй пак</li>
+    </ol>
+  </div>
+
+  <div class="box">
+    <h2>Вариант 2 — через саму игру</h2>
+    <ol>
+      <li>Нажми «⬇ Скачать» — скачается <code>MyMusicPack.zip</code></li>
+      <li>Открой zip — двойной щелчок по нему</li>
+      <li>Зайди в Minecraft → Настройки → Наборы ресурсов... → нажми «Папка с наборами» — игра сама откроет нужную папку</li>
+      <li>Перетащи папку <code>MyMusicPack</code> из окна zip в это окно</li>
+      <li>Вернись в игру и активируй пак</li>
+    </ol>
+  </div>
+</body>
+</html>
